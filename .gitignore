@@ -5,3 +5,5 @@ __pycache__/
 .coverage
 htmlcov/
 *.pyc
+.env
+database.db
